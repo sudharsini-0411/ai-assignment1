@@ -1,0 +1,32 @@
+COREP C 01.00 - Own Funds Regulatory Text Extract
+
+CRR Article 25 - Common Equity Tier 1 capital
+Common Equity Tier 1 capital shall consist of the sum of the following:
+(a) capital instruments provided that the conditions laid down in Article 28 or, where applicable, Article 29 are met;
+(b) share premiums related to the instruments referred to in point (a);
+(c) retained earnings;
+(d) accumulated other comprehensive income;
+(e) other reserves;
+(f) funds for general banking risk.
+
+CRR Article 26 - Retained earnings
+For the purposes of point (c) of Article 25, retained earnings shall consist of:
+(a) retained earnings at the end of the previous year;
+(b) eligible interim or year-end profits not included in points (a), (d) or (e) of Article 25.
+
+CRR Article 28 - Common shares
+Capital instruments shall qualify as Common Equity Tier 1 instruments only if all the following conditions are met:
+(a) the instruments are issued directly by the institution;
+(b) the instruments are paid up and their purchase is not funded directly or indirectly by the institution;
+(c) the instruments are classified as equity under the applicable accounting framework;
+(d) the instruments are clearly and separately disclosed on the institution's balance sheet.
+
+COREP Instructions C 01.00:
+- Row 010: Capital instruments and the related share premium accounts (CRR Article 28)
+- Row 110: Retained earnings (CRR Article 26)  
+- Row 290: Common Equity Tier 1 capital (CRR Article 25)
+
+Calculation Rules:
+- CET1 Total = Ordinary Shares + Share Premium + Retained Earnings + Other CET1 items - Deductions
+- All amounts should be reported in thousands of euros
+- Negative amounts should be reported in brackets
